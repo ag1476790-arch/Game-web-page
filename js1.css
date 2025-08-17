@@ -1,0 +1,94 @@
+*{
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+
+
+
+h1{
+    height: 5rem;
+    color:White;
+    background-color: black;
+
+    line-height: 5rem;
+}
+.c1{
+    height: 175px;
+    width: 175px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+img{
+    height: 150px;
+    width: 150px;
+    object-fit:cover;
+    border-radius: 50%;
+}
+.c{
+    display: flex;
+    justify-content: center;
+    gap:1cm;
+    margin-top: 1cm;
+}
+.c1:hover{
+   
+    cursor: pointer;
+   
+    background-color: black;
+  
+}
+.score{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    gap:1cm;
+    font-size: 1cm;
+   margin-top: 0.5cm;
+    margin-left: 1.5cm;
+}
+#myscore,#compscore{
+    font-size: 1.5cm;
+
+}
+#co{
+    Color:white;
+     background-color: yellowgreen;
+    font-size: 0.75cm;
+    display:inline-block;
+    margin-top: 1cm;
+    border-radius: 1rem;
+    line-height: 3rem;
+    
+}
+#msg{
+
+    color: white;
+    background-color: black;
+    font-size: 0.75cm;
+    display:inline-block;
+    margin-top: 1cm;
+    border-radius: 1rem;
+    line-height: 3rem;
+
+}
+#reset{
+    color:white;
+    background-color:blue;
+    font-size: 0.5cm;
+    line-height: 3rem;
+    display:inline-block;
+    margin-top: 1cm;
+    border-radius: 1rem;
+    gap: 5cm;
+
+}
+#reset:hover,#co:hover{
+    opacity: 0.4;
+    cursor: pointer;
+}
